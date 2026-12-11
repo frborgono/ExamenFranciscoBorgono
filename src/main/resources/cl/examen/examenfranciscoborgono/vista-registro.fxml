@@ -32,21 +32,21 @@
                               <Label text="Tipo" />
                               <Label text="Nombre" GridPane.rowIndex="1" />
                               <Label text="Cantidad de Stock" GridPane.rowIndex="2" />
-                              <ComboBox prefWidth="173.0" GridPane.columnIndex="1">
+                              <ComboBox fx:id="cbxTipo" prefWidth="173.0" promptText="Seleccione" GridPane.columnIndex="1">
                                  <GridPane.margin>
                                     <Insets right="5.0" />
                                  </GridPane.margin></ComboBox>
-                              <TextField GridPane.columnIndex="1" GridPane.rowIndex="1">
+                              <TextField fx:id="txtNombre" promptText="Lavanda" GridPane.columnIndex="1" GridPane.rowIndex="1">
                                  <GridPane.margin>
                                     <Insets right="5.0" />
                                  </GridPane.margin></TextField>
-                              <TextField GridPane.columnIndex="1" GridPane.rowIndex="2">
+                              <TextField fx:id="txtStock" promptText="Mayor que cero" GridPane.columnIndex="1" GridPane.rowIndex="2">
                                  <GridPane.margin>
                                     <Insets right="5.0" />
                                  </GridPane.margin></TextField>
                            </children>
                         </GridPane>
-                        <TitledPane animated="false" collapsible="false" prefHeight="125.0" prefWidth="310.0" text="Flor">
+                        <TitledPane fx:id="tpFlor" animated="false" collapsible="false" prefHeight="125.0" prefWidth="310.0" text="Flor">
                           <content>
                             <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
                                  <children>
@@ -66,22 +66,46 @@
                                                 <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
                                              </padding>
                                           </Label>
-                                          <CheckBox mnemonicParsing="false" GridPane.columnIndex="1" />
+                                          <CheckBox fx:id="chkTemporada" mnemonicParsing="false" GridPane.columnIndex="1" />
                                           <Label text="Color" GridPane.rowIndex="1">
                                              <padding>
                                                 <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
                                              </padding>
                                           </Label>
-                                          <TextField maxWidth="140.0" prefWidth="100.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                          <TextField fx:id="txtColor" maxWidth="140.0" prefWidth="100.0" promptText="Rojo" GridPane.columnIndex="1" GridPane.rowIndex="1" />
                                        </children>
                                     </GridPane>
                                  </children>
                               </AnchorPane>
                           </content>
                         </TitledPane>
-                        <TitledPane animated="false" collapsible="false" prefHeight="144.0" prefWidth="299.0" text="Arbusto">
+                        <TitledPane fx:id="tpArbusto" animated="false" collapsible="false" prefHeight="144.0" prefWidth="299.0" text="Arbusto">
                           <content>
-                            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                                 <children>
+                                    <GridPane layoutX="-2.0" prefHeight="116.0" prefWidth="299.0">
+                                      <columnConstraints>
+                                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                                      </columnConstraints>
+                                      <rowConstraints>
+                                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                      </rowConstraints>
+                                       <children>
+                                          <Label text="Necesita Transporte" />
+                                          <Label text="Ubicacion" GridPane.rowIndex="1" />
+                                          <Label text="Peso (kg)" GridPane.rowIndex="2" />
+                                          <ComboBox fx:id="cbxUbicacion" prefWidth="150.0" promptText="Seleccione" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                          <CheckBox fx:id="chkTransporte" mnemonicParsing="false" GridPane.columnIndex="1" />
+                                          <TextField fx:id="txtKilos" promptText="En kilogramos" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                                       </children>
+                                       <padding>
+                                          <Insets left="10.0" />
+                                       </padding>
+                                    </GridPane>
+                                 </children></AnchorPane>
                           </content>
                         </TitledPane>
                      </children>
@@ -92,24 +116,28 @@
                           <content>
                             <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
                                  <children>
-                                    <TableView prefHeight="264.0" prefWidth="281.0">
+                                    <TableView fx:id="tblTabla" prefHeight="264.0" prefWidth="281.0">
                                       <columns>
-                                        <TableColumn prefWidth="75.0" text="C1" />
-                                        <TableColumn prefWidth="75.0" text="C2" />
+                                        <TableColumn fx:id="clmCodigo" prefWidth="50.19998174905777" text="Codigo" />
+                                        <TableColumn fx:id="clmTipo" prefWidth="57.199981689453125" text="Tipo" />
+                                          <TableColumn fx:id="clmNombre" prefWidth="57.199981689453125" text="Nombre" />
+                                          <TableColumn fx:id="clmStock" prefWidth="57.199981689453125" text="Stock" />
+                                          <TableColumn fx:id="clmPrecio" prefWidth="57.199981689453125" text="Precio" />
                                       </columns>
                                     </TableView>
                                  </children>
                               </AnchorPane>
                           </content>
                         </TitledPane>
-                        <HBox prefHeight="53.0" prefWidth="281.0">
+                        <HBox prefHeight="45.0" prefWidth="281.0">
                            <children>
-                              <Button mnemonicParsing="false" text="Button" />
-                              <Button mnemonicParsing="false" text="Button">
+                              <Button mnemonicParsing="false" text="Registrar" />
+                              <Button mnemonicParsing="false" text="Detalle">
                                  <HBox.margin>
                                     <Insets />
                                  </HBox.margin>
                               </Button>
+                              <Button mnemonicParsing="false" text="Eliminar" />
                            </children>
                            <padding>
                               <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
@@ -118,6 +146,7 @@
                               <Insets />
                            </VBox.margin>
                         </HBox>
+                        <Label prefHeight="18.0" prefWidth="274.0" />
                      </children></VBox>
                </children>
             </HBox>
