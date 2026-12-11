@@ -4,6 +4,7 @@ public abstract class Planta {
     //Este caso es basado en un vivero, esta es la clase abstracta de todas las planntas que se venden
 
     //Atributos basicos de cada planta
+
     private String codigo;
     private String nombre;
     private int stock;
