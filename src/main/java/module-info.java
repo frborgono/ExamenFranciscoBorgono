@@ -6,4 +6,6 @@ module cl.examen.examenfranciscoborgono {
 
     opens cl.examen.examenfranciscoborgono to javafx.fxml;
     exports cl.examen.examenfranciscoborgono;
+    exports cl.examen.examenfranciscoborgono.controller;
+    opens cl.examen.examenfranciscoborgono.controller to javafx.fxml;
 }
