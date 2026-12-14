@@ -10,6 +10,7 @@ CREATE TABLE planta (
                         de_temporada BOOLEAN NOT NULL DEFAULT FALSE,
                         color VARCHAR(20),
                         necesita_transporte BOOLEAN NOT NULL DEFAULT FALSE,
-                        peso DOUBLE NOT NULL
+                        ubicacion VARCHAR(30),
+                        peso DOUBLE
 
 )

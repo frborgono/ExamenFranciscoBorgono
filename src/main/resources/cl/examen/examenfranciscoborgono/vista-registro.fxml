@@ -5,7 +5,7 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.examen.examenfranciscoborgono.controller.RegistroController">
+<AnchorPane prefHeight="447.0" prefWidth="637.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.examen.examenfranciscoborgono.controller.RegistroController">
    <children>
       <VBox layoutY="-2.0" prefHeight="400.0" prefWidth="600.0">
          <children>
@@ -131,13 +131,13 @@
                         </TitledPane>
                         <HBox prefHeight="45.0" prefWidth="281.0">
                            <children>
-                              <Button mnemonicParsing="false" text="Registrar" />
-                              <Button mnemonicParsing="false" text="Detalle">
+                              <Button fx:id="btnRegistrar" mnemonicParsing="false" onAction="#registrar" text="Registrar" />
+                              <Button fx:id="btnDetalle" mnemonicParsing="false" onAction="#verDetalle" text="Detalle">
                                  <HBox.margin>
                                     <Insets />
                                  </HBox.margin>
                               </Button>
-                              <Button mnemonicParsing="false" text="Eliminar" />
+                              <Button fx:id="btnEliminar" mnemonicParsing="false" onAction="#eliminar" text="Eliminar" />
                            </children>
                            <padding>
                               <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
@@ -146,7 +146,7 @@
                               <Insets />
                            </VBox.margin>
                         </HBox>
-                        <Label prefHeight="18.0" prefWidth="274.0" />
+                        <Label fx:id="lblMensaje" prefHeight="96.0" prefWidth="304.0" />
                      </children></VBox>
                </children>
             </HBox>

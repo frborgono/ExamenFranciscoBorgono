@@ -25,4 +25,8 @@ public class GestorPlantas {
     public List<Planta> getPlantas() {
         return plantas;
     }
+
+    public void eliminar(Planta planta){
+        plantas.remove(planta);
+    }
 }

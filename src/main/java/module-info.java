@@ -8,4 +8,5 @@ module cl.examen.examenfranciscoborgono {
     exports cl.examen.examenfranciscoborgono;
     exports cl.examen.examenfranciscoborgono.controller;
     opens cl.examen.examenfranciscoborgono.controller to javafx.fxml;
+    opens cl.examen.examenfranciscoborgono.model to javafx.base;
 }

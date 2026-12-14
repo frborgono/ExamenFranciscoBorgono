@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="12" prefWidth="300" prefHeight="260" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.examen.examenfranciscoborgono.controller.DetalleController">
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+    <Label fx:id="lblNombre" style="-fx-font-size: 19; -fx-font-weight: bold;"/>
+    <Label fx:id="lblDatos" style="-fx-line-spacing: 4;"/>
+    <Button text="Cerrar" onAction="#cerrar" cancelButton="true"/>
+</VBox>
